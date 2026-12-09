@@ -1,0 +1,91 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #eeeeee;
+}
+
+/* Фиксированная шапка */
+header {
+    background-color: #333333;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: calc(100% - 60px);
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Отступ для шапки */
+main {
+    padding: 100px 20px 30px;
+    text-align: center;
+}
+
+/* Карточки */
+.card {
+    position: relative;
+    background-color: white;
+    padding: 40px;
+    margin: 25px auto;
+    max-width: 400px;
+    border-radius: 12px;
+}
+
+/* Бейдж */
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+/* Кнопка */
+button {
+    padding: 12px 25px;
+    background-color: #4389d6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Оверлей */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+}
+
+/* Модальное окно */
+.modal {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    z-index: 21;
+}
